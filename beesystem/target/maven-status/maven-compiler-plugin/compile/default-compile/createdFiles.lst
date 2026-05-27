@@ -1,0 +1,13 @@
+com\example\voltguard\service\EstoqueService.class
+com\example\voltguard\model\ItemPedido.class
+com\example\voltguard\service\AuditoriaService.class
+com\example\voltguard\model\RegistroAuditoria.class
+com\example\voltguard\service\GerenteService.class
+com\example\voltguard\enums\PerfilUsuario.class
+com\example\voltguard\enums\TipoAcaoAuditoria.class
+com\example\voltguard\model\Pedido.class
+com\example\voltguard\app\Main.class
+com\example\voltguard\database\ConexaoSupabase.class
+com\example\voltguard\model\Material.class
+com\example\voltguard\enums\StatusPedido.class
+com\example\voltguard\model\Usuario.class

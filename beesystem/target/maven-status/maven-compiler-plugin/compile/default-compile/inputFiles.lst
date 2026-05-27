@@ -1,0 +1,13 @@
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\app\Main.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\database\ConexaoSupabase.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\enums\PerfilUsuario.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\enums\StatusPedido.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\enums\TipoAcaoAuditoria.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\model\ItemPedido.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\model\Material.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\model\Pedido.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\model\RegistroAuditoria.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\model\Usuario.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\service\AuditoriaService.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\service\EstoqueService.java
+C:\Users\felip\Desktop\BeeSystem\beesystem\src\main\java\com\example\voltguard\service\GerenteService.java

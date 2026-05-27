@@ -1,0 +1,13 @@
+package com.example.voltguard.enums;
+
+public enum  TipoAcaoAuditoria {
+    CRIACAO_PEDIDO,
+    APROVACAO_PEDIDO,
+    REJEICAO_PEDIDO,
+    EDICAO_PEDIDO,
+    EXCLUSAO_PEDIDO,
+    RECEBIMENTO_CARGA,
+    REGISTRO_DISPARIDADE,
+    CONSULTA_LOCALIZACAO_LOTE,
+    CHECKOUT_SAIDA,
+}
