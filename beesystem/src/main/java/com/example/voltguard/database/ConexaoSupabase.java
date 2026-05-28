@@ -1,7 +1,24 @@
 package com.example.voltguard.database;
-import java.sql.Connection; //Connection representa a conexão com banco
-import java.sql.DriverManager; //DriverManager abre a conexão JDBC
-import java.sql.SQLException; //SQLException trata erros do banco
+
+import java.sql.Connection;
+import java.sql.SQLException;
+import javax.sql.DataSource;
+import org.springframework.stereotype.Component;
+
+@Component
 public class ConexaoSupabase {
-    
+
+    private final DataSource dataSource;
+
+    public ConexaoSupabase(DataSource dataSource) {
+        this.dataSource = dataSource;
+    }
+
+    public Connection getConnetion() throws SQLException {
+        return dataSource.getConnection();
+    }
+
+    public Connection getConnection() throws SQLException {
+        return getConnetion();
+    }
 }

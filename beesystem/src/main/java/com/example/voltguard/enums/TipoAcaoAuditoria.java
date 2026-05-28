@@ -1,6 +1,6 @@
 package com.example.voltguard.enums;
 
-public enum  TipoAcaoAuditoria {
+public enum TipoAcaoAuditoria {
     CRIACAO_PEDIDO,
     APROVACAO_PEDIDO,
     REJEICAO_PEDIDO,
